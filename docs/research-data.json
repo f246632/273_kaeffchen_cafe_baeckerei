@@ -1,0 +1,71 @@
+{
+  "cafe_name": "Käffchen Café & Bäckerei",
+  "location": {
+    "address": "Kaulbachstraße 71",
+    "postal_code": "12247",
+    "city": "Berlin",
+    "district": "Lankwitz",
+    "country": "Deutschland"
+  },
+  "contact": {
+    "phone": "+49 174 3808292",
+    "phone_display": "+49 174 3808292",
+    "email": "",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=K%C3%A4ffchen%20Caf%C3%A9%20%26%20B%C3%A4ckerei&query_place_id=ChIJdzidFhlbqEcRmJ4s7NGOmi4"
+  },
+  "social_media": {
+    "instagram": "https://www.instagram.com/kaeffchen_lankwitz/",
+    "instagram_handle": "@kaeffchen_lankwitz",
+    "instagram_stats": {
+      "followers": 157,
+      "following": 87,
+      "posts": 29
+    },
+    "facebook": "https://m.facebook.com/p/K%C3%A4ffchen-100054452920985/",
+    "facebook_likes": 70
+  },
+  "ratings": {
+    "google_rating": "4.7",
+    "restaurant_guru_rating": "4.7",
+    "total_reviews_guru": 158
+  },
+  "description": {
+    "tagline": "Café & Bäckerei in Berlin-Lankwitz",
+    "short": "Gemütliches Café mit selbstgebackenen Köstlichkeiten und bestem Kaffee",
+    "long": "Käffchen ist ein charmantes Café und Bäckerei im Herzen von Lankwitz. Wir bieten ein einzigartiges, köstliches Frühstück in gemütlicher Atmosphäre, selbstgemachte Leckereien und exzellenten Kaffee. Unsere Croissants sind besonders ausgezeichnet, und wir legen großen Wert auf persönlichen Service und Qualität."
+  },
+  "menu_highlights": {
+    "bakery": [
+      "Frische Brötchen",
+      "Hausgemachte Croissants",
+      "Berliner",
+      "Sandwiches"
+    ],
+    "coffee": [
+      "Filterkaffee",
+      "Espresso",
+      "Cappuccino",
+      "Latte Macchiato",
+      "Verschiedene Teesorten"
+    ],
+    "food": [
+      "Frühstück (mit Reservierung)",
+      "Filet Américain",
+      "Belegte Brötchen",
+      "Selbstgemachte Köstlichkeiten"
+    ],
+    "price_range": "€1-10 pro Person"
+  },
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Frühstück",
+    "Gemütliche Atmosphäre",
+    "Selbstgebackene Waren",
+    "Persönlicher Service",
+    "Allein speisen möglich"
+  ],
+  "images_downloaded": 10,
+  "data_enhanced": true,
+  "research_date": "2025-10-25"
+}

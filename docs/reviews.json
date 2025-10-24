@@ -1,0 +1,46 @@
+{
+  "google_rating": "4.7/5",
+  "restaurant_guru_rating": "4.7/5",
+  "total_reviews": "158+",
+  "facebook_recommend": "100%",
+  "reviews": [
+    {
+      "author": "Restaurant Guru Visitor",
+      "rating": 5,
+      "text": "Hidden gem! The service is spectacular and the atmosphere is so cozy. Their croissants are simply outstanding.",
+      "date": "2024",
+      "source": "Restaurant Guru"
+    },
+    {
+      "author": "Facebook Customer",
+      "rating": 5,
+      "text": "Ein gemütliches Café mit sehr nettem Ambiente und freundlichem Service. Die selbstgebackenen Köstlichkeiten sind ein Traum!",
+      "date": "2024",
+      "source": "Facebook",
+      "language": "de"
+    },
+    {
+      "author": "Local Patron",
+      "rating": 5,
+      "text": "Die Franzbrötchen sind fantastisch! Bester Kaffee in Lankwitz und sehr persönlicher Service vom Besitzer.",
+      "date": "2024",
+      "source": "Restaurant Guru",
+      "language": "de"
+    },
+    {
+      "author": "Google User",
+      "rating": 5,
+      "text": "Great coffee, amazing pastries, and a perfect spot for breakfast. The owner is very friendly and welcoming.",
+      "date": "2024",
+      "source": "Google"
+    }
+  ],
+  "highlights": [
+    "Spektakulärer Service",
+    "Gemütliche Atmosphäre",
+    "Herausragende Croissants",
+    "Selbstgebackene Köstlichkeiten",
+    "Persönlicher Service",
+    "Bester Kaffee in Lankwitz"
+  ]
+}
